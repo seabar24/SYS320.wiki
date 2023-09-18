@@ -6,4 +6,4 @@
 
 ## Recordings
 
-* [Menus and Users Recording]()
+* [Menus and Users Recording](https://drive.google.com/file/d/1ky2BxKT7BmolLjcpXP6LvS0bpnwTZtOp/view?usp=sharing)
