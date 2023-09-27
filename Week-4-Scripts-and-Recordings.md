@@ -15,4 +15,4 @@
 * [windows.txt]()
 ## Recordings
 
-* [Parse Threat Intel Recording]()
+* [Parse Threat Intel Recording](https://drive.google.com/file/d/1SGHt-TqN2ZrFZgUQH39S-o0LLpXHar1E/view?usp=sharing)
