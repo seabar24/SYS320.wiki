@@ -1,15 +1,15 @@
 ## Scripts
 
-* [process_n_service.ps1]()
+* [process_n_service.ps1](https://github.com/seabar24/SYS320/blob/Home/process_n_service.ps1)
 
-* [WMI.ps1]()
+* [WMI.ps1](https://github.com/seabar24/SYS320/blob/Home/WMI.ps1)
 
-* [Week9code.ps1]()
+* [Week9code.ps1](https://github.com/seabar24/SYS320/blob/Home/Week9code.ps1)
 ### CSV Files
 
-* [myProcesses]()
+* [myProcesses](https://github.com/seabar24/SYS320/blob/Home/myProcesses.csv)
 
-* [myServices]()
+* [myServices](https://github.com/seabar24/SYS320/blob/Home/myServices.csv)
 
 ## Recordings
 
