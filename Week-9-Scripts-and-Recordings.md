@@ -13,4 +13,4 @@
 
 ## Recordings
 
-* [Week 9 Recording]()
+* [Week 9 Recording](https://drive.google.com/file/d/13bVXzLwwchneTB4QTogWLcPGco-OG-gl/view?usp=sharing)
