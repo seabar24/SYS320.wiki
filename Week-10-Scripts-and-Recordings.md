@@ -4,4 +4,4 @@
 
 ## Recordings
 
-* [Week 10 Recording]()
+* [Get Service Logs Recording]()
