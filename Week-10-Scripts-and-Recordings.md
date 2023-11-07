@@ -4,4 +4,4 @@
 
 ## Recordings
 
-* [Get Service Logs Recording]()
+* [Get Service Logs Recording](https://drive.google.com/file/d/1GavjoeA69DIzNnBAWubnDGC_RmuUJRZY/view?usp=sharing)
