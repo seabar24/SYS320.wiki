@@ -4,4 +4,4 @@
 
 ## Recordings
 
-* [Parsing Threat Intel Recording]()
+* [Parsing Threat Intel Recording](https://drive.google.com/file/d/1k1eqsaMR2Blk5gdw3Uv371BwnjRBzI7F/view?usp=sharing)
